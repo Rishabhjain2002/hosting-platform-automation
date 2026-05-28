@@ -1,0 +1,30 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+
+  "type": "module",
+
+  "scripts": {
+    "dev": "nodemon server.js",
+    "worker": "nodemon worker.js"
+  },
+
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+
+  "dependencies": {
+    "bullmq": "^5.77.2",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "ioredis": "^5.10.1",
+    "mongoose": "^9.6.2"
+  },
+
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
